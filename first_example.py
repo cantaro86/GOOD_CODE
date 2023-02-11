@@ -8,11 +8,13 @@ def printa(x):
 
 
 
-a = 50
+b = 50+1
 
 print("Python is here: ", flush=True)
 py_path = subprocess.check_output("which python", shell=True)
 print( py_path.decode('UTF-8') )                 # returns a bite string, needs decoding
+
+print(b)
 
 phrase = ['printed', 'with', 'a', 'dash', 'in', 'between']
 for word in phrase:
