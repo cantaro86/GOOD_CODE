@@ -6,6 +6,9 @@ def printa(x):
     print( "x = ", x )
     return 0
 
+def show(*args):
+    for i in args:
+        print(i)
 
 
 b = 50+1
@@ -26,3 +29,4 @@ print('cats', 'dogs', 'mice', sep=',')
 for i in range(5):
     printa(i)
 
+show(1,2,3)
