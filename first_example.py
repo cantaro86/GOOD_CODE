@@ -9,7 +9,7 @@ def printa(x):
 
 def show(*args):
     for i in args:
-        print(i)
+        print("iteration ", i)
 
 
 b = 50 + 1
@@ -27,9 +27,16 @@ print("them")
 
 print("cats", "dogs", "mice", sep=",")
 
-for i in range(5):
+for i in range(2):
     printa(i)
 
 printa(os.getcwd())
 
 show(1, 2, 3)
+
+var1 = 33
+var2 = 3 // 2
+var3 = -3 // 2
+
+print(var2)
+print(var3)
