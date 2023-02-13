@@ -1,5 +1,11 @@
-import subprocess
 import os
+import subprocess
+import sys
+
+print("version: ")
+print(sys.version)
+print("pwd: ")
+print(os.getcwd())
 
 
 def printa(x):
