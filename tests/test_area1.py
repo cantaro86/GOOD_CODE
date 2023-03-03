@@ -5,7 +5,8 @@
 
 import unittest
 
-from testing import Rectangle, area_rect
+from testing import Rectangle
+from testing import area_rect
 
 # from nose2.tools import params
 
