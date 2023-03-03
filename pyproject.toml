@@ -21,3 +21,13 @@ force_single_line = true
 skip = '*.pyc,*.ts,./test,./.git'
 count = ''
 quiet-level = 3
+
+[tool.pydocstyle]
+# D107: Missing docstring in __init__
+# D100: Missing docstring in public module
+# D104: Missing docstring in public package
+# D103: Missing docstring in public function
+# D105: Missing docstring in magic method
+add-ignore = ["D107", "D100", "D104", "D103", "D105"]
+convention = "google"
+ignore_decorators = "property"

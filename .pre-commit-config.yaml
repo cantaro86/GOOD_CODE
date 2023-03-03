@@ -36,3 +36,10 @@ repos:
     -   id: codespell
         additional_dependencies: [tomli]
         args: ["--write-changes"]
+-   repo: https://github.com/pycqa/pydocstyle
+    rev: 6.3.0
+    hooks:
+    -   id: pydocstyle
+        additional_dependencies: ["toml"]
+        files: ./square # or "exclude" are precommit options
+        # exclude: 'examples|tests|scripts'
