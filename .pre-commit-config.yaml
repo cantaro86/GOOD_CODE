@@ -30,3 +30,9 @@ repos:
     -   id: isort
         name: isort (python)
         args: ["--profile", "black", "--filter-files"]
+-   repo: https://github.com/codespell-project/codespell
+    rev: v2.2.2
+    hooks:
+    -   id: codespell
+        additional_dependencies: [tomli]
+        args: ["--write-changes"]

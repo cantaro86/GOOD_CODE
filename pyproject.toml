@@ -16,3 +16,8 @@ squaring = "square.__main__:main"
 profile = "black"
 line_length = 88
 force_single_line = true
+
+[tool.codespell]
+skip = '*.pyc,*.ts,./test,./.git'
+count = ''
+quiet-level = 3
