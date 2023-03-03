@@ -16,5 +16,8 @@
     "python.linting.flake8Args": [
         "--max-line-length=88"
     ],
-    "isort.check": true
+    "isort.check": true,
+    "isort.args": [
+        "--profile black"
+    ]
 }

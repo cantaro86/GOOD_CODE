@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "square"
+version = "0.0.1"
+authors = [{ name = "Nicola", email = "nicola.cantarutti@epfl.ch" }]
+description = "Prints the square of a number. Run with 'squaring number' "
+requires-python = ">=3.7"
+
+[project.scripts]
+squaring = "square.__main__:main"
+
+[tool.isort]
+profile = "black"
+line_length = 88
+force_single_line = true
