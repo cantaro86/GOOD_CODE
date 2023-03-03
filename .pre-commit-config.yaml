@@ -41,5 +41,5 @@ repos:
     hooks:
     -   id: pydocstyle
         additional_dependencies: ["toml"]
-        files: ./square # or "exclude" are precommit options
+        files: square # or "exclude" are precommit options
         # exclude: 'examples|tests|scripts'
