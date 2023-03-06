@@ -5,7 +5,8 @@ import math
 
 import pytest
 
-from testing import Rectangle, area_rect
+from testing import Rectangle
+from testing import area_rect
 
 
 def test_area():

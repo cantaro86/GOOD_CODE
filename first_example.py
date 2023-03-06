@@ -1,3 +1,4 @@
+# %%
 import os
 import subprocess
 import sys
@@ -22,10 +23,12 @@ b = 50 + 1
 print(b)
 
 
+#  %%
 print("Python is here: ", flush=True)
 py_path = subprocess.check_output("which python", shell=True)
 print(py_path.decode("UTF-8"))  # returns a bite string, needs decoding
 
+# %%
 phrase = ["printed", "with", "a", "dash", "in", "between"]
 for word in phrase:
     print(word, end="-")
@@ -46,3 +49,5 @@ var3 = -3 // 2
 
 print(var2)
 print(var3)
+
+# %%
