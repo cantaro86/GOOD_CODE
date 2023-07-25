@@ -7,7 +7,13 @@ name = "square"
 version = "0.0.1"
 authors = [{ name = "Nicola", email = "nicola.cantarutti@epfl.ch" }]
 description = "Prints the square of a number. Run with 'squaring number' "
-requires-python = ">=3.7"
+readme = "README.md"
+requires-python = ">=3.8"
+# dependencies = [
+#    "requests",
+#    'importlib-metadata; python_version=="3.9"',
+#    "numpy"
+#]
 
 [project.scripts]
 squaring = "square.__main__:main"
@@ -31,3 +37,26 @@ quiet-level = 3
 add-ignore = ["D107", "D100", "D104", "D103", "D105"]
 convention = "google"
 ignore_decorators = "property"
+
+
+[project.urls]
+"Homepage" = "https://github.com/your_name_here/something"
+"Bug Tracker" = "https://github.com/your_name_here/something/issues"
+
+
+
+
+# Search for packages in .
+# [tool.setuptools]
+# packages = ["numpy"]
+
+# [tool.setuptools.packages]
+# find = {}  # Scanning implicit namespaces is active by default
+
+# DATA
+
+# [tool.setuptools.packages.find]
+# where = ["src"]
+
+# [tool.setuptools.package-data]
+# mypkg = ["*.txt", "*.rst"]
