@@ -13,6 +13,7 @@ repos:
     -   id: check-json
     -   id: name-tests-test
         args: [--pytest-test-first]
+        exclude: ^tests/rectangle.py
     -   id: requirements-txt-fixer
     -   id: check-toml
 -   repo: https://github.com/psf/black

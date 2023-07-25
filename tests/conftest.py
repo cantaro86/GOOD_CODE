@@ -1,6 +1,5 @@
 import pytest
-
-from testing import Rectangle
+from rectangle import Rectangle
 
 
 @pytest.fixture

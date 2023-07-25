@@ -7,4 +7,5 @@ def do_something_wrong():
         var = 1 / 0
         return var
     except ZeroDivisionError:
+        # logger.error("yo yo error")
         logger.exception("Division by zero")

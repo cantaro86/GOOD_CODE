@@ -5,8 +5,8 @@
 
 import unittest
 
-from testing import Rectangle
-from testing import area_rect
+from rectangle import Rectangle
+from rectangle import area_rect
 
 # from nose2.tools import params
 
@@ -16,16 +16,17 @@ def test_area():
 
 
 class TestArea(unittest.TestCase):
-    #  use setup to initialize the object.
-    # It is called for each test
-    # def setUp(self):
-    #     self.rectangle = Rectangle(8, 2)
-    #     print("number of calls", Rectangle.call_number)
+    # Use setUp or setUpClass to initialize the object.
+    # setUp is called for each test. setUpClass only one time.
 
-    @classmethod
-    def setUpClass(self):
+    def setUp(self):
         self.rectangle = Rectangle(8, 2)
         print("number of calls", Rectangle.call_number)
+
+    # @classmethod
+    # def setUpClass(self):
+    #     self.rectangle = Rectangle(8, 2)
+    #     print("number of calls", Rectangle.call_number)
 
     def test_area_unit1(self):
         self.assertEqual(area_rect(2, 3), 6, "Should be 6")

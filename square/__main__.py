@@ -8,7 +8,7 @@ from square import create_square  # absolute import. Works with python -m square
 
 def main():
     edge = sys.argv[1]
-    rect = create_square.Square(int(edge))
+    rect = create_square.Square(edge)
     print("area = ", rect.area())
 
 

@@ -7,6 +7,7 @@ now = datetime.now()
 current_time = now.strftime("%H:%M:%S")
 
 
+# %(levelname)s: [%(filename)s:%(lineno)s - %(funcName)10s() ] %(message)s
 FORMATTER = logging.Formatter("%(asctime)s — %(name)s — %(levelname)s — %(message)s")
 LOG_FILE = "square_log_" + current_time + ".log"
 
