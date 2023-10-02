@@ -4,8 +4,9 @@
 import math
 
 import pytest
-from rectangle import Rectangle
-from rectangle import area_rect
+
+from .rectangle import Rectangle
+from .rectangle import area_rect
 
 
 def test_area():
