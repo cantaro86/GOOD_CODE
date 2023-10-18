@@ -1,7 +1,5 @@
 #  In pre-commit-config I excluded this file from the
 #  name-tests-test
-#  It is not possible to import from parent dir, so I added it here.
-#  In a real library I install with "pip install -e ."
 
 
 def area_rect(b, h):

@@ -3,3 +3,4 @@ __pycache__
 *info
 *.log
 .DS_Store
+.coverage

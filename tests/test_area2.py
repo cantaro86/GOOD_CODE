@@ -1,6 +1,8 @@
 # Some testing examples
 # Using pytest
 
+# pytest --cov-branch --cov=. --cov-report html tests/
+
 import math
 
 import pytest
