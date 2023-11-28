@@ -1,6 +1,4 @@
 {
-    "python.linting.flake8Enabled": true,
-    "python.linting.enabled": true,
     "python.testing.unittestArgs": [
         "-v",
         "-s",
@@ -13,11 +11,11 @@
     "python.testing.pytestArgs": [
         "tests"
     ],
-    "python.linting.flake8Args": [
-        "--max-line-length=88"
-    ],
     "isort.check": true,
     "isort.args": [
         "--profile black"
+    ],
+    "flake8.args": [
+        "--config=.flake8"
     ]
 }

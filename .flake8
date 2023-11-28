@@ -1,5 +1,8 @@
 [flake8]
-ignore = E266
+ignore = E266,
+         E302,
+         E704,
+         E305
 ; too many leading #
 ; 	E203,  # E203: whitespace before ':'
 ; 	W503  # W503: line break before binary operator
