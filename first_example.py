@@ -14,9 +14,11 @@ def printa(x):
     return 0
 
 
-def show(*args):
+def show(*args, **kwargs):
     for i in args:
         print("iteration ", i)
+    for i, j in kwargs.items():
+        print(f"key = {i}, value = {j}")
 
 
 b = 50 + 1
@@ -42,8 +44,8 @@ for i in range(2):
 printa(os.getcwd())
 
 show(1, 2, 3)
+show(a=11, b=12, c=13)
 
-var1 = 33
 var2 = 3 // 2
 var3 = -3 // 2
 
