@@ -22,7 +22,8 @@ def test_perimeter():
 
 
 @pytest.mark.parametrize(
-    "dimensions, result", [((1, 1), 1), ((2, 2), 4), ((100, 2), 200), ((5, 0), 0)]
+    "dimensions, result",
+    [((1, 1), 1), ((2, 2), 4), ((100, 2), 200), ((5, 0), 0)],
 )
 def test_areas(dimensions, result):
     assert area_rect(*dimensions) == result
