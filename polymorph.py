@@ -31,13 +31,14 @@ class Hexagon(Polygon):
 
 # Driver code
 R = Triangle()
-R.noofsides()
-
-R = Pentagon()
-R.noofsides()
-
+P = Pentagon()
 K = Hexagon()
-K.noofsides()
+
+polygons = [R, P, K]
+
+for p in polygons:
+    p.noofsides()
+
 
 try:
     P = Polygon()
